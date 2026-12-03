@@ -249,7 +249,8 @@ def api_chat():
 
     try:
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
+
             contents=recent_context,
             config={
                 "system_instruction": SYSTEM_INSTRUCTION,
